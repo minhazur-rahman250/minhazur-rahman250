@@ -4,7 +4,7 @@
 
 Software engineer. I start with the person who has the problem, then build the system that solves it, from the database to the screen.
 
-**[See my portfolio](https://minhazur-rahman250.github.io/portfolio/)**, drawn with 16,516 dots. Each one stands for 10,000 people in Bangladesh.
+**[See my portfolio](https://minhazur-rahman250.github.io/portfolio/)**, Congratulations dear, you find me on purpose who can think your thought how to solve your problems.
 
 ## Projects
 
